@@ -41,4 +41,4 @@ A **pull request** is a collaboration area where work in one branch is reviewed 
 
 1. Click **Create pull request**.
 
-1. With the pull request created, Mona will check your progress and share the next steps. ...
+1. With the pull request created, Mona will check your progress and share the next steps.
